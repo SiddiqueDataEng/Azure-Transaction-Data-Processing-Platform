@@ -1,0 +1,155 @@
+MIT License
+
+Copyright (c) 2026 Azure Transaction Data Processing Platform (ATDPP)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+
+THIRD-PARTY LICENSES
+
+This software includes third-party components with their own licenses:
+
+Azure SDK for Python
+- License: MIT License
+- Copyright: Microsoft Corporation
+
+FastAPI
+- License: MIT License
+- Copyright: Sebastián Ramírez
+
+Pandas
+- License: BSD 3-Clause License
+- Copyright: AQR Capital Management, LLC, Lambda Foundry, Inc. and PyData Development Team
+
+Scikit-learn
+- License: BSD 3-Clause License
+- Copyright: The scikit-learn developers
+
+NumPy
+- License: BSD 3-Clause License
+- Copyright: NumPy Developers
+
+Requests
+- License: Apache License 2.0
+- Copyright: Kenneth Reitz
+
+Pydantic
+- License: MIT License
+- Copyright: Samuel Colvin
+
+Uvicorn
+- License: BSD 3-Clause License
+- Copyright: Tom Christie
+
+Pytest
+- License: MIT License
+- Copyright: Holger Krekel and others
+
+================================================================================
+
+AZURE SERVICES TERMS
+
+This software is designed to work with Microsoft Azure services. Use of Azure 
+services is subject to the Microsoft Azure Service Terms and Microsoft Privacy 
+Statement:
+
+- Azure Service Terms: https://azure.microsoft.com/en-us/support/legal/
+- Microsoft Privacy Statement: https://privacy.microsoft.com/en-us/privacystatement
+
+================================================================================
+
+DATA PROCESSING AND PRIVACY
+
+This software processes financial transaction data. Users are responsible for:
+
+1. Ensuring compliance with applicable data protection regulations (GDPR, CCPA, etc.)
+2. Implementing appropriate data security measures
+3. Obtaining necessary consents for data processing
+4. Maintaining audit trails and data lineage
+5. Implementing data retention and deletion policies
+
+================================================================================
+
+SECURITY DISCLAIMER
+
+This software includes fraud detection capabilities and handles sensitive 
+financial data. Users must:
+
+1. Implement proper authentication and authorization
+2. Use secure communication channels (HTTPS/TLS)
+3. Regularly update dependencies and security patches
+4. Conduct security assessments and penetration testing
+5. Monitor for security vulnerabilities and incidents
+
+================================================================================
+
+COMPLIANCE NOTICE
+
+This software may be subject to various regulatory requirements including but 
+not limited to:
+
+- Payment Card Industry Data Security Standard (PCI DSS)
+- Sarbanes-Oxley Act (SOX)
+- General Data Protection Regulation (GDPR)
+- California Consumer Privacy Act (CCPA)
+- Financial Industry Regulatory Authority (FINRA) rules
+
+Users are responsible for ensuring compliance with all applicable regulations 
+in their jurisdiction.
+
+================================================================================
+
+SUPPORT AND MAINTENANCE
+
+This software is provided as-is. For enterprise support, professional services, 
+or custom development, please contact:
+
+Email: support@atdpp-platform.com
+Website: https://github.com/SiddiqueDataEng/Azure-Transaction-Data-Processing-Platform
+
+================================================================================
+
+CHANGELOG
+
+Version 1.0.0 (2026-01-29)
+- Initial release of Azure Transaction Data Processing Platform
+- Real-time transaction processing with Event Hubs and Stream Analytics
+- Advanced fraud detection using machine learning models
+- Comprehensive monitoring and alerting capabilities
+- Production-ready infrastructure templates (Bicep and Terraform)
+- Complete API documentation and testing framework
+- Enterprise-grade security and compliance features
+
+================================================================================
+
+ACKNOWLEDGMENTS
+
+This project was developed using Microsoft Azure services and open-source 
+technologies. We acknowledge the contributions of the open-source community 
+and Microsoft Azure team in making this platform possible.
+
+Special thanks to:
+- Microsoft Azure team for cloud services and documentation
+- FastAPI community for the excellent web framework
+- Scikit-learn team for machine learning capabilities
+- Pandas team for data processing functionality
+- The broader Python and open-source community
+
+================================================================================
